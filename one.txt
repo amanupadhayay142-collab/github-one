@@ -1,1 +1,2 @@
-hello development
+
+hello conflict resolved
